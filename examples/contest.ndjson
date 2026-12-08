@@ -1,0 +1,8 @@
+{"op":"open","campaign":"june"}
+{"op":"evidence","seq":1,"rows":[["embed",6,0,0],["tools",6,0,0],["chat",7,0,0]]}
+{"op":"release"}
+{"op":"claim","revision":1,"slice":"tools","profile":"pilot","requests":6}
+{"op":"claim","revision":1,"slice":"embed","profile":"pilot","requests":6}
+{"op":"claim","revision":1,"slice":"chat","profile":"ramp","requests":10}
+{"op":"inspect"}
+{"op":"close"}
