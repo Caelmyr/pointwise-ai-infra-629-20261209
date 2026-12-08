@@ -19,7 +19,12 @@ class Report:
 
 
 def probability(pairs):
-    trials = min(128, pairs.size)
+    # The fair-sign null is defined over independent discordant pairs only;
+    # agreement (tie) counts stay in the receipt for auditing but never
+    # enlarge the binomial trial count or move the tail probability.
+    trials = pairs.discordant
+    if trials == 0:
+        return Fraction(1, 1)
     return Fraction(sum(comb(trials, k) for k in range(pairs.wins, trials + 1)), 1 << trials)
 
 
